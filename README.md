@@ -1,5 +1,3 @@
-Yes. I replaced the details I know with **your profile details** and removed the details that belong to Pathivada Sathwik. I have **not invented** your GitHub username, email, portfolio, or competitive-programming ratings where I don't have a confirmed value.
-
 <h1 align="center">Kuna Remanth Kumar</h1>
 
 <h3 align="center">
@@ -115,17 +113,17 @@ I am a Computer Science undergraduate at National Institute of Technology, Patna
 <h2>GitHub At A Glance</h2>
 
 <p align="center">
-<img width="48%" src="https://github-readme-streak-stats.herokuapp.com?user=YOUR_GITHUB_USERNAME&theme=github-dark&hide_border=true"/>
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YOUR_GITHUB_USERNAME&theme=github_dark"/>
+<img width="48%" src="https://github-readme-streak-stats.herokuapp.com?user=Remanth05&theme=github-dark&hide_border=true"/>
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Remanth05&theme=github_dark"/>
 </p>
 
 <p align="center">
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YOUR_GITHUB_USERNAME&theme=github_dark"/>
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=YOUR_GITHUB_USERNAME&theme=github_dark&utcOffset=5.5"/>
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Remanth05&theme=github_dark"/>
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Remanth05&theme=github_dark&utcOffset=5.5"/>
 </p>
 
 <p align="center">
-<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_GITHUB_USERNAME&theme=github_dark"/>
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Remanth05&theme=github_dark"/>
 </p>
 
 <h2>Currently Exploring</h2>
