@@ -57,7 +57,7 @@ I am a Computer Science undergraduate at National Institute of Technology, Patna
 <h2>Snapshot</h2>
 
 * Pursuing **B.Tech in Computer Science & Engineering** at **National Institute of Technology, Patna**
-* CGPA: **7.17/10.0**
+* CGPA: **7.67/10.0**
 * Competitive Programmer with strong foundations in **Data Structures & Algorithms**
 * Experienced through internships at **NALCO (Systems Department), Web Stack Academy, and InternPe**
 * Interested in **Software Development, Data Engineering, AI/ML, Backend Engineering, and Scalable Applications**
